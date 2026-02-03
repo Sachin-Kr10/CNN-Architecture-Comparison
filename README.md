@@ -85,18 +85,3 @@ Experimental results show that ConvNet achieved the highest accuracy of 96.65%.
 ### Best Performing Model
 🏆 **ConvNet (96.65% Accuracy)**
 
----
-
-## 🛠️ Technologies Used
-
-- Python
-- TensorFlow / Keras
-- NumPy
-- Matplotlib
-- Google Colab
-- Scikit-learn
-
----
-
-## 📁 Project Structure
-
